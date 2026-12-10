@@ -1,0 +1,133 @@
+@import url("./global.css");
+
+body {
+    background-color: var(--color-primary-dark);
+    color: var(--color-neutral-light);
+    font-family: var(--font-body);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+    position: relative;
+}
+
+.odisseia {
+    position: fixed;
+    top: 0px;
+    left: 0px;
+    height: 100vh;
+    width: auto;
+    z-index: 1px;
+    pointer-events: none;
+}
+
+.homem-aranha {
+    position: fixed;
+    top: 0px;
+    right: 0px;
+    height: 100vh;
+    width: auto;
+    z-index: 1px;
+    pointer-events: none;
+}
+
+.logo {
+    position: fixed;
+    bottom: 30px;
+    left: 110px;
+    width: 140px;
+    z-index: 2px;
+}
+
+main {
+    position: relative;
+    z-index: 3px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 48px;
+    width: 100%;
+    max-width: 380px;
+}
+
+h1 {
+    font-family: var(--font-title);
+    font-size: var(--font-size-h1);
+    font-weight: 400px;
+    line-height: 64px;
+    color: var(--color-neutral-light);
+}
+
+h1 span {
+    color: var(--color-primary-red);
+}
+
+.registration {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 28px;
+}
+
+.campo {
+    display: flex;
+    flex-direction: column;
+}
+
+.campo label {
+    font-size: var(--font-size-caption);
+    color: var(--color-neutral-light);
+    margin-bottom: 4px;
+}
+
+.campo input {
+    background: transparent;
+    border-bottom: 1.5px solid var(--color-primary-red);
+    color: var(--color-neutral-light);
+    font-family: var(--font-body);
+    font-size: var(--font-size-body);
+    padding: 4px 0px;
+    outline: none;
+}
+
+.campo input.borda-azul {
+    border-bottom-color: var(--color-secondary-marinho);
+}
+
+.botoes {
+    display: flex;
+    justify-content: center;
+    gap: 32px;
+    margin-top: 16px;
+}
+
+button {
+    padding: 8px 32px;
+    border-radius: 20px;
+    font-family: var(--font-body);
+    font-size: var(--font-size-caption);
+    font-weight: 600px;
+    color: var(--color-neutral-light);
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.btn-concluir {
+    background-color: var(--color-primary-dark);
+    border: 1.5px solid var(--color-primary-red);
+}
+
+.btn-concluir:hover {
+    background-color: var(--color-primary-red);
+}
+
+.btn-voltar {
+    background-color: var(--color-primary-blue);
+    border: 1.5px solid var(--color-primary-blue);
+}
+
+.btn-voltar:hover {
+    background-color: var(--color-secondary-marinho);
+    border-color: var(--color-secondary-marinho);
+}
